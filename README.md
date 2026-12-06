@@ -1,4 +1,4 @@
-# Web PMII Sidoarjo: Sistem Infromasi Oragnisasi Profil Administrasi & Approval SK
+# Web PMII Sidoarjo: Sistem Informasi Organisasi Profil Administrasi & Approval SK
 
 ## Ringkasan Proyek
 Platform ini adalah sistem manajemen informasi dan administrasi terpadu yang dikembangkan khusus untuk **PMII Sidoarjo**. Fokus utama aplikasi ini adalah mendigitalisasi proses pengajuan dan verifikasi surat keputusan (SK) melalui alur kerja persetujuan yang terstruktur Serta sebagai Company-Profile Organisasi.
@@ -25,3 +25,9 @@ Pengembangan logika alur kerja (*workflow logic*) dan struktur database pada pro
 
 ---
 *Dikembangkan oleh Mohef Tech untuk mendukung digitalisasi organisasi PMII Sidoarjo.*
+
+---
+
+## Butuh Sistem Serupa?
+
+Mohef Tech membangun sistem informasi dan administrasi untuk organisasi, komunitas, dan instansi. Konsultasikan kebutuhan Anda lewat WhatsApp: [Hubungi Mohef Tech](https://wa.me/6282336744354).
